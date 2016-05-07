@@ -7,5 +7,5 @@ Resources used:
 * http://openweathermap.org/forecast5
 
 Learnings:
-* wit.ai documentation cuts off before API implementation
+* wit.ai tutorial cuts off before API implementation
 * spent an hour trying to figure out why the bot wouldn't recognize date, only to realize that I had to build the merge, fetch and say within the wit.ai UI :(
