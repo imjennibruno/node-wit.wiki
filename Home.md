@@ -8,4 +8,4 @@ Resources used:
 
 Learnings:
 * wit.ai documentation cuts off before API implementation
-* spent 3 hours trying to figure out why the bot wouldn't recognize date, only to realize that I had to build the merge, fetch and say within the wit.ai UI :(
+* spent an hour trying to figure out why the bot wouldn't recognize date, only to realize that I had to build the merge, fetch and say within the wit.ai UI :(
